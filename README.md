@@ -15,21 +15,21 @@ My work integrates epidemiologic methods, real-world health data, mathematical m
 <tr>
 <td width="50%" valign="top">
 <strong>Epidemiology & real-world evidence</strong><br>
-Longitudinal data analysis, causal inference, Bayesian methods, and evidence synthesis.
+Longitudinal data analysis, causal inference, Bayesian methods, and evidence synthesis
 </td>
 <td width="50%" valign="top">
 <strong>Applied data science</strong><br>
-Machine learning, natural language processing, and AI-assisted research workflows.
+Machine learning, natural language processing, and AI-assisted research workflows
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <strong>Mathematical modeling</strong><br>
-Infectious disease transmission, intervention scenarios, and population health.
+Infectious disease transmission, intervention scenarios, and population health
 </td>
 <td width="50%" valign="top">
 <strong>Knowledge translation</strong><br>
-Data visualization, reproducible research, and community-engaged science.
+Data visualization, reproducible research, and community-engaged science
 </td>
 </tr>
 </table>
